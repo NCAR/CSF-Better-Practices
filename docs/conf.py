@@ -64,7 +64,7 @@ html_css_files = ['theme_override.css','custom.css']
 
 # The name of an image file (relative to this directory) to place at the top
 # of the sidebar.
-html_logo = os.path.join('_static','csf_logo.png')
+html_logo = os.path.join('_static','csf_logo_stack_color_2026_04.png')
 
 # -- Intersphinx control -----------------------------------------------------
 intersphinx_mapping = {'numpy':("https://docs.scipy.org/doc/numpy/", None)}
